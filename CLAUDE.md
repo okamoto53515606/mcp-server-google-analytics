@@ -5,18 +5,18 @@
 ## 基本コマンド
 
 ### ビルド・開発
-- `pnpm build` - TypeScript を JavaScript にコンパイル（出力先: `dist/`）
-- `pnpm dev` - ts-node で開発モード起動
-- `pnpm start` - コンパイル済みの `dist/index.js` を起動
+- `npm run build` - TypeScript を JavaScript にコンパイル（出力先: `dist/`）
+- `npm run dev` - ts-node で開発モード起動
+- `npm start` - コンパイル済みの `dist/index.js` を起動
 
 ### テスト
-- `pnpm test` - `tests/` ディレクトリの Vitest テストを実行
+- `npm test` - `tests/` ディレクトリの Vitest テストを実行
 - Vitest で構成、Node.js 環境をターゲット
 
 ### コード品質
-- `pnpm lint` - `src/` ディレクトリに Biome リンターを実行
-- `pnpm format` - Biome でコードフォーマット（書き込みあり）
-- `pnpm check` - Biome チェックを実行し自動修正
+- `npm run lint` - `src/` ディレクトリに Biome リンターを実行
+- `npm run format` - Biome でコードフォーマット（書き込みあり）
+- `npm run check` - Biome チェックを実行し自動修正
 
 ## プロジェクトアーキテクチャ
 

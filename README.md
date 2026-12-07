@@ -240,12 +240,12 @@ npm install -g mcp-server-ga4
 ## 開発
 
 ```bash
-pnpm install
-pnpm build     # TypeScript コンパイル
-pnpm dev       # 開発モードで起動
-pnpm test      # テスト実行
-pnpm lint      # リント
-pnpm format    # フォーマット
+npm install
+npm run build     # TypeScript コンパイル
+npm run dev       # 開発モードで起動
+npm test          # テスト実行
+npm run lint      # リント
+npm run format    # フォーマット
 ```
 
 ## 元リポジトリ
